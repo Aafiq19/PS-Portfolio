@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture 09 - Mohomed Aafiq | Software Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- Dynamic Background Animation (Canvas) -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Snake Scroll Indicator -->
+    <div class="scroll-progress-container">
+        <svg class="scroll-svg" width="40" height="90%" viewBox="0 0 40 100" preserveAspectRatio="none">
+            <path class="scroll-path-track" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+            <path class="scroll-path-progress" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+        </svg>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Aafiq<span style="color:var(--primary-color)">.</span></a>
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#projects">Projects</a></li>
+                        <li><a href="index.html#academic-journey" class="active">Academic Journey</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                    <!-- Theme Toggle Button -->
+                    <button id="themeToggleBtn" class="theme-btn">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <div class="menu-toggle" id="menuToggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Lecture Detail Section -->
+    <section class="section" style="padding-top: 150px; min-height: 80vh;">
+        <div class="container">
+            <div class="lecture-detail-wrapper"
+                style="max-width: 900px; margin: 0 auto; background: var(--card-bg); border-radius: 20px; padding: 50px; border: 1px solid var(--glass-border); backdrop-filter: blur(10px);">
+
+                <div style="margin-bottom: 40px; border-bottom: 1px solid var(--glass-border); padding-bottom: 20px;">
+                    <p
+                        style="color: var(--primary-color); font-weight: 600; margin-bottom: 10px; font-family: var(--font-heading);">
+                        <i class="fa-solid fa-user-tie"></i> LECTURE 09
+                    </p>
+                    <h1 style="font-size: 2.5rem; margin-bottom: 15px;">Grooming & Professional Etiquette — Presenting Yourself with Confidence</h1>
+                    <p style="color: #aaa; font-size: 1rem; margin-bottom: 25px; display: flex; align-items: center; gap: 8px;">
+                        <i class="fa-solid fa-user-tie" style="color: var(--primary-color);"></i> Conducted By: <span style="color: #fff; font-weight: 500;">Ms. Oshini Wimalasena</span>
+                    </p>
+                    <p style="color: #ccc; font-size: 1.1rem;">In this lecture, I learned that grooming and etiquette are not about looking wealthy or performing social rituals — they are about respect. Respect for yourself, respect for others, and respect for the opportunity in front of you. This reframing changed how I thought about professional appearance. I had always considered grooming as a superficial concern, but the lecture made a compelling case that how you present yourself either supports your abilities or distracts from them. A strong answer in an interview can be undermined by wrinkled clothes, unkempt nails, or an overpowering fragrance.<br><br>The concept of personal branding was equally eye-opening. I came to understand that personal branding is not a LinkedIn profile — it is the repeated impression you create through consistent habits. Every time you show up prepared, dressed appropriately, communicate clearly, and treat everyone respectfully — from a professor to a security guard — you are building (or eroding) your personal brand. The lecture also covered digital etiquette, handshake protocol, listening behaviour, respecting diversity, and maintaining personal boundaries, all of which form part of what it means to be professionally mature.</p>
+                </div>
+
+                <div style="display: grid; gap: 40px;">
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-bullseye"></i> Learning Objectives
+                        </h3>
+                        <ul style="list-style-type: disc; padding-left: 20px; color: #ddd; display: grid; gap: 10px;">
+                            <li>Understand the difference between grooming and etiquette, and why both contribute to professional credibility and personal branding.</li>
+                            <li>Learn the practical elements of professional appearance, hygiene, and attire for different contexts — interviews, presentations, and workplace settings.</li>
+                            <li>Identify key social etiquette skills including greeting, listening, respecting diversity, and maintaining appropriate personal and digital boundaries.</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-key"></i> Key Concepts Learned
+                        </h3>
+                        <p style="color: #ddd; margin-bottom: 10px;">One of the most useful concepts I learned was the distinction between grooming and etiquette expressed as a simple formula: grooming is how you present yourself, and etiquette is how you make others feel in your presence. Together, they define professionalism. I also found the five questions before choosing an outfit — is it clean, ironed, appropriate, fitted, and contextually correct? — a practical and memorable framework. The section on respecting diversity reinforced that professional behaviour is inclusive behaviour: not mocking accents, using correct names, respecting religious and cultural attire, and avoiding intrusive personal questions are all part of conducting yourself with maturity.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-wrench"></i> Practical Knowledge Gained
+                        </h3>
+                        <div class="tags" style="margin-bottom: 15px;">
+                            <span class="tag">#ProfessionalGrooming</span>
+                            <span class="tag">#BusinessEtiquette</span>
+                            <span class="tag">#PersonalBranding</span>
+                        </div>
+                        <p style="color: #ddd;">This lecture gave me highly actionable knowledge. I now have a grooming checklist I can follow before any important event, a clearer understanding of how to dress appropriately for different professional contexts, and specific language for introducing myself professionally in ten seconds or less. I also gained awareness about things I had not previously considered — like the impact of fragrance in a confined interview room, or the impression left by biting nails or chewing gum in public. The listening etiquette section was particularly impactful: it made me realise that how I listen in a conversation is just as visible — and just as important — as how I speak.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-brain"></i> Personal Reflection
+                        </h3>
+                        <p
+                            style="color: #ddd; font-style: italic; border-left: 3px solid var(--primary-color); padding-left: 15px;">
+                            What I appreciated most about this lecture was that it treated grooming and etiquette not as rules to memorise, but as habits of respect to internalise. The opening statement — that etiquette is about making others feel comfortable around you, not about being perfect — was something I found genuinely reassuring. The case study of the student at the career fair who dressed simply but carried herself with confidence and clarity made the point vividly: it is not about the price tag, it is about care and intention. This lecture gave me both the practical knowledge and the mindset shift to approach professional situations with greater confidence.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div style="margin-top: 50px; text-align: center;">
+                    <a href="index.html#academic-journey" class="btn"><i class="fa-solid fa-arrow-left"></i> Back to
+                        Academic Journey</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Mohomed Aafiq. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lenis for Smooth Scrolling -->
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

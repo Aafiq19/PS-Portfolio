@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecture 02 - Mohomed Aafiq | Software Developer</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+  <!-- Dynamic Background Animation (Canvas) -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Snake Scroll Indicator -->
+  <div class="scroll-progress-container">
+    <svg class="scroll-svg" width="40" height="90%" viewBox="0 0 40 100" preserveAspectRatio="none">
+      <path class="scroll-path-track" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+      <path class="scroll-path-progress" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+    </svg>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header id="header">
+    <div class="container">
+      <nav>
+        <a href="index.html" class="logo">Aafiq<span style="color:var(--primary-color)">.</span></a>
+        <div style="display: flex; align-items: center; gap: 20px;">
+          <ul class="nav-links" id="navLinks">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="index.html#academic-journey" class="active">Academic Journey</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+          <!-- Theme Toggle Button -->
+          <button id="themeToggleBtn" class="theme-btn">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <div class="menu-toggle" id="menuToggle">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Lecture Detail Section -->
+  <section class="section" style="padding-top: 150px; min-height: 80vh;">
+    <div class="container">
+      <div class="lecture-detail-wrapper"
+        style="max-width: 900px; margin: 0 auto; background: var(--card-bg); border-radius: 20px; padding: 50px; border: 1px solid var(--glass-border); backdrop-filter: blur(10px);">
+
+        <div style="margin-bottom: 40px; border-bottom: 1px solid var(--glass-border); padding-bottom: 20px;">
+          <p
+            style="color: var(--primary-color); font-weight: 600; margin-bottom: 10px; font-family: var(--font-heading);">
+            <i class="fa-solid fa-laptop-code"></i> LECTURE 02
+          </p>
+          <h1 style="font-size: 2.5rem; margin-bottom: 15px;">Professional Responsibilities & Codes of Ethics in
+            Computing</h1>
+          <p style="color: #aaa; font-size: 1rem; margin-bottom: 25px; display: flex; align-items: center; gap: 8px;">
+              <i class="fa-solid fa-user-tie" style="color: var(--primary-color);"></i> Conducted By: <span style="color: #fff; font-weight: 500;">Mrs. Hishara Weerasinghe</span>
+          </p>
+          <p style="color: #ccc; font-size: 1.1rem;">In this lecture, I learned what it truly means to be a professional
+            not just someone with technical skills, but someone who operates according to ethical standards, maintains
+            accountability, and serves society responsibly. The distinction between a profession, a professional, and
+            professionalism was something I hadn't really thought about before, but after this session it became clear
+            that these are three distinct ideas that work together. A profession requires specialized knowledge and
+            academic training; a professional is someone who applies that knowledge while accepting ethical
+            responsibilities; and professionalism is the attitude and conduct that surrounds all of that.
+            One of the things that really changed my thinking was learning about how broadly computing systems affect
+            the real world healthcare, transportation, finance, infrastructure. That scope of impact made it obvious
+            why ethics in this field is not optional but essential. I also gained a clearer understanding of formal
+            ethical frameworks through the CSSL, IEEE, and ACM codes of ethics, and how these organizations define
+            acceptable conduct for computing professionals.</p>
+        </div>
+
+        <div style="display: grid; gap: 40px;">
+
+          <div>
+            <h3
+              style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+              <i class="fa-solid fa-bullseye"></i> Learning Objectives
+            </h3>
+            <ul style="list-style-type: disc; padding-left: 20px; color: #ddd; display: grid; gap: 10px;">
+              <li>Understand the distinction between profession, professional, and professionalism in the context of
+                computing</li>
+              <li>Learn how codes of ethics guide responsible decision-making for IT professionals.</li>
+              <li>Identify the multi-layered responsibilities computing professionals hold toward clients, employers,
+                colleagues, and society.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3
+              style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+              <i class="fa-solid fa-key"></i> Key Concepts Learned
+            </h3>
+            <p style="color: #ddd; margin-bottom: 10px;">I found it particularly valuable to understand
+              that a code of ethics is not just a formality it is a formal framework
+              that helps professionals navigate real ethical dilemmas by
+              defining acceptable conduct and providing guidance when situations
+              are unclear. The lecture introduced me to three major professional
+              bodies: the CSSL, whose code emphasizes professionalism, honesty,
+              competence, and national development; the IEEE, which prioritizes
+              safety, welfare, and the rejection of bribery; and the ACM, whose framework
+              covers contributing to society, respecting privacy, avoiding harm,
+              and upholding confidentiality. Together, these frameworks helped me
+              understand that ethical behavior in computing is both a personal commitment
+              and a collective professional standard.</p>
+          </div>
+
+          <div>
+            <h3
+              style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+              <i class="fa-solid fa-wrench"></i> Practical Knowledge Gained
+            </h3>
+            <div class="tags" style="margin-bottom: 15px;">
+              <span class="tag">#ProfessionalEthics</span>
+              <span class="tag">#ComputingResponsibility</span>
+              <span class="tag">#CodeOfEthics</span>
+            </div>
+            <p style="color: #ddd;">After this lecture, I was able to understand how ethical
+              decision-making works in real computing contexts for example,
+              recognizing that releasing untested software, mishandling user
+              data, or using someone else's intellectual property are not
+              just technical failures but ethical violations with genuine
+              consequences for people. I learned to think about my responsibilities
+              not only to whoever I'm building a system for, but also to my employer,
+              my colleagues, and the wider public. This framing that every computing professional
+              carries a social responsibility is something I'll carry into every project I work on</p>
+          </div>
+
+          <div>
+            <h3
+              style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+              <i class="fa-solid fa-brain"></i> Personal Reflection
+            </h3>
+            <p
+              style="color: #ddd; font-style: italic; border-left: 3px solid var(--primary-color); padding-left: 15px;">
+              What I found most thought-provoking about this lecture was how it placed ethics at the center of what it
+              means to be
+              good at your job not as an add-on, but as a core attribute.
+              I'd always thought of ethics as something abstract or philosophical,
+              but this session made it concrete and directly relevant to my field.
+              Knowing that organizations like CSSL, IEEE, and ACM have established detailed codes
+              that practicing professionals are expected to follow made me feel more connected to the
+              professional community I'm working toward joining. It was a genuinely motivating session.
+            </p>
+          </div>
+
+        </div>
+
+        <div style="margin-top: 50px; text-align: center;">
+          <a href="index.html#academic-journey" class="btn"><i class="fa-solid fa-arrow-left"></i> Back to Academic
+            Journey</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Mohomed Aafiq. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lenis for Smooth Scrolling -->
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohomed Aafiq | Software Developer</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+  <!-- Dynamic Background Animation (Canvas) -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Snake Scroll Indicator -->
+  <div class="scroll-progress-container">
+    <svg class="scroll-svg" width="40" height="90%" viewBox="0 0 40 100" preserveAspectRatio="none">
+      <!-- Background Track -->
+      <path class="scroll-path-track" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+      <!-- Progress Line (The Snake Body) -->
+      <path class="scroll-path-progress" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+    </svg>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header id="header">
+    <div class="container">
+      <nav>
+        <a href="#" class="logo">Aafiq<span style="color:var(--primary-color)">.</span></a>
+        <div style="display: flex; align-items: center; gap: 20px;">
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#academic-journey">Academic Journey</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <!-- Theme Toggle Button -->
+          <button id="themeToggleBtn" class="theme-btn">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+
+          <div class="menu-toggle" id="menuToggle">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <video autoplay muted loop id="bgVideo">
+      <!-- <source src="videos/bg.mp4" type="video/mp4"> -->
+    </video>
+
+    <div class="container">
+      <div class="hero-content">
+        <p class="greeting" style="color: var(--primary-color); font-weight: 600; margin-bottom: 10px;">HELLO, I'M</p>
+        <h1><span class="gradient-text">Mohomed Aafiq</span></h1>
+        <p>Cross-Platform Mobile App & Full-Stack Developer building seamless and engaging digital experiences."</p>
+
+        <div class="cta-group">
+          <a href="#projects" class="btn">View My Work</a>
+        </div>
+
+        <div class="social-hero">
+          <a href="https://github.com/Aafiq19" target="_blank"><i class="fa-brands fa-github"></i></a>
+          <a href="#" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="mailto:mohommadaafiq04@email.com"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Profile Image Overlay (Optional absolute visual) -->
+    <!-- We can position this absolutely or use flexbox. 
+             Since the original had a profile image, let's keep it but make it sleek.
+             For desktop, we'll shift it to the right. -->
+
+    <div style="position: absolute; right: 10%; bottom: 10%; display: none;" class="desktop-profile">
+      <!-- Using JS or CSS media query to show this only on large screens if desired, 
+                  but simplest is often to put it in the flow. 
+                  Let's rely on the flexbox flow in a grid/flex container for robust layout.
+                  I will adjust main CSS to handle side-by-side if I put it in container.
+             -->
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>About <span>Me</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="profile-display" style="display: flex; justify-content: center;">
+          <div class="profile-wrapper">
+            <div class="glow-circle"></div>
+            <img src="images/profile.jpeg" alt="Mohomed Aafiq" class="profile-img">
+          </div>
+        </div>
+
+        <div class="about-text">
+          <h3>Future-Ready Developer</h3>
+          <p>
+            I am a passionate Cross-Platform Mobile App & Full-Stack Developer, focused on building intuitive and
+            high-performing digital solutions.
+            I thrive on learning modern technologies and applying them to solve real-world challenges.
+          </p>
+          <p>
+            I specialize in crafting seamless mobile experiences, responsive web interfaces, and robust backend systems.
+            My goal is to work on impactful projects that innovate and elevate the user experience.
+          </p>
+
+
+          <div class="stats">
+            <div class="stat-item">
+              <h3>2+</h3>
+              <p>Years Coding</p>
+            </div>
+            <div class="stat-item">
+              <h3>10+</h3>
+              <p>Projects Done</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>My <span>Projects</span></h2>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card">
+          <div class="project-img">
+            <img src="./images/weatherapp.jpeg" alt="">
+          </div>
+          <div class="project-info">
+            <h3>WeatherApplication-Flutter</h3>
+            <div class="tags">
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+            </div>
+            <p>Full-statck e-commerce solutionn using microservices architecture</p>
+            <div class="project-links">
+              <a href="#" title="View Code"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card">
+          <div class="project-img">
+            <img src="./images/shoe.jpeg" alt="">
+          </div>
+          <div class="project-info">
+            <h3>The MAQ_SHOES e-commerce website</h3>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">PHP</span>
+            </div>
+            <p>Full-statck e-commerce solutionn using microservices architecture</p>
+            <div class="project-links">
+              <a href="#" title="View Code"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card">
+          <div class="project-img">
+            <img src="./images/note.jpeg" alt="">
+          </div>
+          <div class="project-info">
+            <h3>Note-App</h3>
+            <div class="tags">
+              <span class="tag">Flutter</span>
+              <span class="tag">dart</span>
+            </div>
+            <p>Full-statck e-commerce solutionn using microservices architecture</p>
+            <div class="project-links">
+              <a href="#" title="View Code"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card">
+          <div class="project-img">
+            <img src="./images/logistics.jpeg" alt="">
+          </div>
+          <div class="project-info">
+            <h3>logistics management application</h3>
+            <div class="tags">
+              <span class="tag">Java</span>
+              <span class="tag">MySQL</span>
+            </div>
+            <p>Full-statck e-commerce solutionn using microservices architecture</p>
+            <div class="project-links">
+              <a href="#" title="View Code"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </article>
+        <!-- Project 5 -->
+        <article class="project-card">
+          <div class="project-img">
+            <img src="images/mern.jpeg" alt="">
+          </div>
+          <div class="project-info">
+            <h3>Hardware Shop Management System - MERN Stack</h3>
+            <div class="tags">
+              <span class="tag">MongoDB</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">React.js</span>
+              <span class="tag">Node.js</span>
+            </div>
+            <p>Full-statck e-commerce solutionn using microservices architecture</p>
+            <div class="project-links">
+              <a href="#" title="View Code"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </article>
+        <!-- Project 6 -->
+        <article class="project-card">
+          <div class="project-img">
+            <i class="fa-solid fa-list-check"></i>
+          </div>
+          <div class="project-info">
+            <h3>MysuperHero-App</h3>
+            <div class="tags">
+              <span class="tag">Java</span>
+              <span class="tag">xml</span>
+            </div>
+            <p>Full-statck e-commerce solutionn using microservices architecture</p>
+            <div class="project-links">
+              <a href="#" title="View Code"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Watch • Learn • <span>Grow</span></h2>
+      </div>
+
+      <!-- Project Hero Section -->
+      <div class="project-hero">
+        <h3>From passive observation to personal commitment one promise at a time</h3>
+        <p>This was one of the most hands-on and genuinely rewarding experiences
+          I had during my second year at university. Together with ten of my teammates
+          from the Faculty of Computing, we designed and ran an interactive environmental
+          awareness stall that walked participants through a four-step journey watching,
+          learning, reflecting, and committing. It was not a lecture or a poster campaign; it
+          was a real conversation about the environment, and it felt meaningful.
+          What made this project special was how much of it we built ourselves
+          from the QR-based quiz and the Eco Promise board to the seed packets
+          and printed bookmarks. Every detail was thought through, funded equally
+          by all eleven of us, and executed as a team. By the end of the day, watching
+          strangers walk up to the board and pin their personal pledges to the earth made
+          the weeks of planning feel completely worth it.</p>
+        <div class="project-badges">
+          <div class="badge"><i class="fa-solid fa-earth-americas"></i> Community Impact</div>
+          <div class="badge"><i class="fa-solid fa-users"></i> Team Project</div>
+          <div class="badge"><i class="fa-solid fa-leaf"></i> Eco-Initiative</div>
+        </div>
+      </div>
+
+      <!-- Project Overview & Objectives -->
+      <div class="project-subsection">
+        <h3>Project Overview</h3>
+        <p
+          style="color: #ccc; font-size: 1.1rem; text-align: center; max-width: 800px; margin: 0 auto 40px; line-height: 1.6;">
+          When we were given the brief for the Professional Skills
+          group project, we knew we wanted to do something that actually
+          created impact not just something that looked good on paper.
+          After throwing around a few ideas, we landed on an environmental
+          awareness stall, and honestly, I think it was the right call.
+          The concept was simple but structured: guide people through
+          a short but meaningful experience using video content, an
+          online quiz, a personal eco-promise, and a small take-home
+          gift in the form of a seedling.
+          We called it Watch • Learn • Grow and those three words
+          described the journey exactly. Visitors would watch an awareness
+          video, learn through a ten-question QR quiz, and then grow
+          by committing to a personal eco-promise and leaving with a seed
+          to plant at home. The stall ran on our university campus and
+          brought in students and staff from across the faculty.
+          It was one of those projects where the concept felt small at
+          the start, but the execution showed us just how much thought
+          and coordination goes into creating something that genuinely
+          engages people.
+        </p>
+
+        <div class="impact-grid">
+          <div class="impact-card">
+            <i class="fa-solid fa-bullseye"></i>
+            <h4>Educate</h4>
+            <p>Raise environmental awareness among students and staff in an engaging, interactive format.</p><br>
+            <p>Encourage participants to reflect on their own daily environmental habits and choices.</p>
+          </div>
+          <div class="impact-card">
+            <i class="fa-solid fa-handshake-angle"></i>
+            <h4>Engage</h4>
+            <p>Motivate individuals to make a personal, written eco-promise they could stand behind.</p><br>
+            <p>Use digital tools specifically a QR-linked quiz to bridge offline activity with online engagement.
+            </p>
+          </div>
+          <div class="impact-card">
+            <i class="fa-solid fa-seedling"></i>
+            <h4>Empower</h4>
+            <p>Build a sustainable campus culture through grassroots student initiative.</p><br>
+            <p>Develop real-world professional skills including event management, teamwork, communication, and planning.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Journey Timeline -->
+      <div class="project-subsection">
+        <h3>Our Journey</h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <h4>1. Idea Generation</h4>
+              <p>We started with a brainstorm and the ideas ranged from food
+                stalls to beach cleanups. What we kept coming back to was the
+                idea of awareness: doing something that would actually change
+                how people think, even slightly, rather than something transactional.
+                The environmental stall emerged as the clear winner because it had
+                purpose, structure, and the potential to create a moment of genuine
+                reflection for whoever walked through it.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <h4>2. Planning</h4>
+              <p>Once the concept was locked in, we divided into roles immediately. Eleven people working on one project
+                can get chaotic fast, so structured role distribution was the first thing we sorted out. Over the
+                following weeks, we split responsibilities across stall setup, content preparation, quiz development,
+                documentation, and logistics. Short check-ins kept everyone aligned, and a week-by-week breakdown helped
+                us stay on track without last-minute panic.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <h4>3. Preparation</h4>
+              <p>This was the phase where everything started to feel real. We designed and printed the stickers,
+                bookmarks, and signage. We built the ten-question QR quiz from scratch and tested it multiple times to
+                make sure the links worked. We sourced the seed packets, arranged the Eco Promise board layout, and did
+                a full trial run before the actual event. There were small hiccups — a few print adjustments, a QR code
+                that needed re-generating — but working through those together made the team sharper and more confident
+                going into the day.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <h4>5. Event Execution</h4>
+              <p>The stall day was genuinely exciting. Each of us took our
+                assigned position and the flow worked exactly as we had
+                planned. Visitors would arrive, get guided through the
+                four steps — Watch, Scan & Quiz, Eco Promise, Collect
+                and leave with seeds, stickers, and bookmarks.
+                The Eco Promise board filled up faster than we expected,
+                and the energy around it was something I did not
+                anticipate. Watching people pause, think, and write
+                their pledge sincerely was the highlight of the whole
+                project for me.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <h4>6. Reflection</h4>
+              <p>After the stall, the whole team sat down and debriefed honestly. We talked about what worked — the
+                interactive format, the incentives, the clear step-by-step flow — and what we would do differently, like
+                collecting participant contact details for follow-up and investing in a larger, more visible banner.
+                What stayed with all of us, though, was the realisation that a well-designed awareness activity can
+                genuinely move people. We were not just students putting together an assignment; we were running a real
+                community initiative.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- How We Conducted the Project -->
+      <div class="project-subsection">
+        <h3>How We Conducted the Project</h3>
+        <div class="academic-grid">
+          <div class="lecture-card" style="padding: 30px;">
+            <i class="fa-solid fa-video" style="font-size: 2rem; color: var(--primary-color); margin-bottom: 15px;"></i>
+            <h4 style="margin-bottom: 10px; font-size: 1.2rem;">Stage 1: Watch</h4>
+            <p style="color: #aaa; font-size: 0.95rem;">Participants watched a curated short video highlighting key
+              environmental challenges to set the context.</p>
+          </div>
+          <div class="lecture-card" style="padding: 30px;">
+            <i class="fa-solid fa-qrcode"
+              style="font-size: 2rem; color: var(--primary-color); margin-bottom: 15px;"></i>
+            <h4 style="margin-bottom: 10px; font-size: 1.2rem;">Stage 2: Scan & Quiz</h4>
+            <p style="color: #aaa; font-size: 0.95rem;">Visitors scanned a QR code to participate in a quick,
+              interactive eco-awareness quiz to test their knowledge.</p>
+          </div>
+          <div class="lecture-card" style="padding: 30px;">
+            <i class="fa-solid fa-pen-nib"
+              style="font-size: 2rem; color: var(--primary-color); margin-bottom: 15px;"></i>
+            <h4 style="margin-bottom: 10px; font-size: 1.2rem;">Stage 3: Eco Promise</h4>
+            <p style="color: #aaa; font-size: 0.95rem;">Each individual wrote down a personal commitment to
+              environmental sustainability on our promise board.</p>
+          </div>
+          <div class="lecture-card" style="padding: 30px;">
+            <i class="fa-solid fa-gift" style="font-size: 2rem; color: var(--primary-color); margin-bottom: 15px;"></i>
+            <h4 style="margin-bottom: 10px; font-size: 1.2rem;">Stage 4: Collect</h4>
+            <p style="color: #aaa; font-size: 0.95rem;">Participants were rewarded with a small, eco-friendly token of
+              appreciation for their participation.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Team Experience & Lessons Learned -->
+      <div class="project-subsection">
+        <h3>Team Experience & Lessons Learned</h3>
+        <div class="impact-grid">
+          <div class="impact-card">
+            <i class="fa-solid fa-people-group"></i>
+            <h4>Teamwork & Leadership</h4>
+            <p>Navigating different working styles and learning how to step up to guide tasks to completion efficiently.
+            </p>
+          </div>
+          <div class="impact-card">
+            <i class="fa-solid fa-comments"></i>
+            <h4>Communication</h4>
+            <p>Enhancing both internal team communication and external public engagement skills during the event.</p>
+          </div>
+          <div class="impact-card">
+            <i class="fa-solid fa-clock"></i>
+            <h4>Time Management</h4>
+            <p>Balancing academic workload with the rigorous preparation required for a successful public stall.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Gallery -->
+      <div class="project-subsection">
+        <h3>Project Gallery</h3>
+        <p style="text-align: center; color: #ccc;">A glimpse into our stall, team preparations, and community
+          engagement.</p>
+        <div class="gallery-grid">
+          <!-- 8 Placeholder Images -->
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><img src="./images/pr1.png" alt=""></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><img src="./images/pr2.png" alt=""></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><img src="./images/pr3.png" alt=""></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><img src="./images/pr4.png" alt=""></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><img src="./images/pr5.png" alt=""></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><img src="./images/pr6.png" alt=""></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><img src="./images/pr7.png" alt=""></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><img src="./images/pr8.png" alt=""></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><img src="./images/pr9.png" alt=""></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><img src="./images/pr10.png" alt=""></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><img src="./images/pr11.png" alt=""></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><img src="./images/pr12.png" alt=""></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><img src="./images/pr13.png" alt=""></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><img src="./images/pr14.png" alt=""></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><img src="./images/pr15.png" alt=""></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><img src="./images/pr16.png" alt=""></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><img src="./images/pr18.png" alt=""></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reflection & Impact -->
+      <div class="project-subsection"
+        style="max-width: 800px; margin: 0 auto; background: var(--card-bg); padding: 40px; border-radius: 15px; border: 1px solid var(--glass-border);">
+        <h3 style="margin-bottom: 20px; color: var(--primary-color); text-align: left;"><i
+            class="fa-solid fa-lightbulb"></i> Final Reflection</h3>
+        <p
+          style="color: #ddd; font-style: italic; border-left: 3px solid var(--primary-color); padding-left: 15px; line-height: 1.6;">
+          Watch • Learn • Grow was more than a university assignment — it was a real exercise in initiative,
+          collaboration, and community engagement. Over four weeks, our team of eleven planned, funded, and executed an
+          interactive environmental awareness stall that guided participants through a structured journey from passive
+          observer to active environmental advocate.
+
+          The project pushed me to develop professional skills I could not have built in a lecture hall alone — event
+          management, public communication, budget accountability, digital tool integration, and the kind of teamwork
+          that only comes from genuine shared responsibility. It also reminded me that meaningful impact does not
+          require a large budget or a professional team; it requires purpose, planning, and people who care enough to
+          show up.
+
+          This project represents who I am as a student — someone who takes initiative, works well with others, and
+          cares about making something that matters.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Academic Journey Section -->
+  <section id="academic-journey" class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Academic <span>Journey</span></h2>
+      </div>
+
+      <!-- Lecture Cards Grid -->
+      <div class="academic-grid">
+        <!-- Lecture 1 -->
+        <article class="lecture-card">
+          <div class="project-info">
+            <div class="lecture-header">
+              <i class="fa-solid fa-book-open"></i>
+              <span class="lecture-number">Lecture 01</span>
+            </div>
+            <h3> Online / Office Etiquette</h3>
+            <p>A practical guide to professional communication online and in the workplace. Covers essential email
+              rules, social media awareness, and the etiquette needed to succeed in academic and professional
+              environments.</p>
+            <div class="project-links" style="margin-top: 20px;">
+              <a href="lecture-01.html" class="btn" style="font-size: 0.9rem; padding: 8px 20px;">View Learning
+                Summary</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Lecture 2 -->
+        <article class="lecture-card">
+          <div class="project-info">
+            <div class="lecture-header">
+              <i class="fa-solid fa-laptop-code"></i>
+              <span class="lecture-number">Lecture 02</span>
+            </div>
+            <h3>Professional Responsibilities & Codes of Ethics</h3>
+            <p> An in-depth exploration of what it means to be an ethical
+              computing professional. Covers the definitions of profession
+              and professionalism, major codes of ethics, and the
+              responsibilities IT professionals hold toward clients,
+              employers, colleagues, and society.</p>
+            <div class="project-links" style="margin-top: 20px;">
+              <a href="lecture-02.html" class="btn" style="font-size: 0.9rem; padding: 8px 20px;">View Learning
+                Summary</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Lecture 3 -->
+        <article class="lecture-card">
+          <div class="project-info">
+            <div class="lecture-header">
+              <i class="fa-solid fa-handshake"></i>
+              <span class="lecture-number">Lecture 03</span>
+            </div>
+            <h3>The Art of Negotiation</h3>
+            <p> A comprehensive introduction to negotiation as a professional skill.
+              Explores key principles, strategies, BATNA, communication techniques,
+              and the process of closing agreements in a way that preserves both
+              outcomes and relationships.</p>
+            <div class="project-links" style="margin-top: 20px;">
+              <a href="lecture-03.html" class="btn" style="font-size: 0.9rem; padding: 8px 20px;">View Learning
+                Summary</a>
+            </div>
+          </div>
+        </article>
+        <!-- Lecture 4 -->
+        <article class="lecture-card">
+          <div class="project-info">
+            <div class="lecture-header">
+              <i class="fa-solid fa-lightbulb"></i>
+              <span class="lecture-number">Lecture 04</span>
+            </div>
+            <h3>Introduction to Professional Skills & Workplace Employability</h3>
+            <p>An introductory lecture exploring the foundations of professional skills,
+              employability attributes, and the personal values that shape character
+              and workplace readiness. A strong starting point for understanding what
+              it truly means to be career-ready.</p>
+            <div class="project-links" style="margin-top: 20px;">
+              <a href="lecture-04.html" class="btn" style="font-size: 0.9rem; padding: 8px 20px;">View Learning
+                Summary</a>
+            </div>
+          </div>
+        </article>
+        <!-- Lecture 5 -->
+        <article class="lecture-card">
+          <div class="project-info">
+            <div class="lecture-header">
+              <i class="fa-solid fa-file-lines"></i>
+              <span class="lecture-number">Lecture 05</span>
+            </div>
+            <h3>Crafting an Effective CV (Curriculum Vitae)</h3>
+            <p>A hands-on lecture covering the art of writing a compelling CV from
+              structure and formatting to tailoring content for specific roles.
+              Practical guidance on standing out in a competitive job market from
+              the very first page.</p>
+            <div class="project-links" style="margin-top: 20px;">
+              <a href="lecture-05.html" class="btn" style="font-size: 0.9rem; padding: 8px 20px;">View Learning
+                Summary</a>
+            </div>
+          </div>
+        </article>
+        <!-- Lecture 6 -->
+        <article class="lecture-card">
+          <div class="project-info">
+            <div class="lecture-header">
+              <i class="fa-solid fa-comments"></i>
+              <span class="lecture-number">Lecture 06</span>
+            </div>
+            <h3> Mastering Job Interviews — Verbal & Non-Verbal Communication Strategies</h3>
+            <p>A comprehensive session on interview preparation and performance,
+              covering the critical role of verbal and non-verbal communication,
+              active listening, and the STAR method for structuring confident,
+              evidence-based answers.</p>
+            <div class="project-links" style="margin-top: 20px;">
+              <a href="lecture-06.html" class="btn" style="font-size: 0.9rem; padding: 8px 20px;">View Learning
+                Summary</a>
+            </div>
+          </div>
+        </article>
+        <!-- Lecture 7 -->
+        <article class="lecture-card">
+          <div class="project-info">
+            <div class="lecture-header">
+              <i class="fa-solid fa-briefcase"></i>
+              <span class="lecture-number">Lecture 07</span>
+            </div>
+            <h3>Job Hunting — Navigating the World of Work</h3>
+            <p>A practical session on the essentials of job hunting, combining
+              CV preparation, interview readiness, and self-reflection through
+              structured activities, peer evaluation, and mock interview practice.</p>
+            <div class="project-links" style="margin-top: 20px;">
+              <a href="lecture-07.html" class="btn" style="font-size: 0.9rem; padding: 8px 20px;">View Learning
+                Summary</a>
+            </div>
+          </div>
+        </article>
+        <!-- Lecture 8 -->
+        <article class="lecture-card">
+          <div class="project-info">
+            <div class="lecture-header">
+              <i class="fa-solid fa-brain"></i>
+              <span class="lecture-number">Lecture 08</span>
+            </div>
+            <h3> Emotional Intelligence - Understanding and Managing Emotions in Professional Life</h3>
+            <p>An in-depth exploration of emotional intelligence, covering the five
+              core domains of self-awareness, self-regulation, motivation, empathy,
+              and social skills, and how mastering these shapes professional success
+              and personal growth.</p>
+            <div class="project-links" style="margin-top: 20px;">
+              <a href="lecture-08.html" class="btn" style="font-size: 0.9rem; padding: 8px 20px;">View Learning
+                Summary</a>
+            </div>
+          </div>
+        </article>
+        <!-- Lecture 9 -->
+        <article class="lecture-card">
+          <div class="project-info">
+            <div class="lecture-header">
+              <i class="fa-solid fa-user-tie"></i>
+              <span class="lecture-number">Lecture 09</span>
+            </div>
+            <h3>Grooming & Professional Etiquette - Presenting Yourself with Confidence</h3>
+            <p>A detailed lecture on personal grooming, professional appearance,
+              social etiquette, and digital conduct — exploring how presentation
+              and behaviour shape first impressions, personal branding,
+              and career opportunities in professional settings.</p>
+            <div class="project-links" style="margin-top: 20px;">
+              <a href="lecture-09.html" class="btn" style="font-size: 0.9rem; padding: 8px 20px;">View Learning
+                Summary</a>
+            </div>
+          </div>
+        </article>
+        <!-- Lecture 10 -->
+        <article class="lecture-card">
+          <div class="project-info">
+            <div class="lecture-header">
+              <i class="fa-solid fa-utensils"></i>
+              <span class="lecture-number">Lecture 10</span>
+            </div>
+            <h3>Dining Etiquette & Table Manners — Confidence at Every Table</h3>
+            <p>A thorough workshop on dining etiquette from casual to fine dining,
+              exploring table setting rules, utensil techniques, conversation standards,
+              global cultural differences, and modern digital dining norms for professional
+              and social settings.</p>
+            <div class="project-links" style="margin-top: 20px;">
+              <a href="lecture-10.html" class="btn" style="font-size: 0.9rem; padding: 8px 20px;">View Learning
+                Summary</a>
+            </div>
+          </div>
+        </article>
+        <!-- Lecture 11 -->
+        <article class="lecture-card">
+          <div class="project-info">
+            <div class="lecture-header">
+              <i class="fa-solid fa-folder-open"></i>
+              <span class="lecture-number">Lecture 11</span>
+            </div>
+            <h3> Portfolio Management — Building and Presenting Your Professional Portfolio</h3>
+            <p>A focused lecture on the purpose, types, and construction of professional portfolios,
+              providing a practical guide to curating, organising, and presenting a portfolio that reflects
+              academic growth, career achievements, and personal development.</p>
+            <div class="project-links" style="margin-top: 20px;">
+              <a href="lecture-11.html" class="btn" style="font-size: 0.9rem; padding: 8px 20px;">View Learning
+                Summary</a>
+            </div>
+          </div>
+        </article>
+        <!-- Lecture 12 -->
+        <article class="lecture-card">
+          <div class="project-info">
+            <div class="lecture-header">
+              <i class="fa-solid fa-scale-balanced"></i>
+              <span class="lecture-number">Lecture 12</span>
+            </div>
+            <h3>Business Ethics in Practice — Principles, Threats, and Professional Judgement</h3>
+            <p>A workshop-style lecture examining the five fundamental principles of professional
+              ethics — integrity, objectivity, competence, confidentiality,
+              and professional behaviour — and how to identify ethical threats and make
+              sound judgements in real-world business scenarios.</p>
+            <div class="project-links" style="margin-top: 20px;">
+              <a href="lecture-12.html" class="btn" style="font-size: 0.9rem; padding: 8px 20px;">View Learning
+                Summary</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-title">
+            <h2>Get In <span>Touch</span></h2>
+          </div>
+
+          <div class="contact-container">
+            <p>Interested in working together or have a question? Feel free to reach out!</p>
+
+            <div class="contact-info">
+              <div class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <p>mohommadaafiq04@email.com</p>
+              </div>
+              <div class="contact-item">
+                <i class="fa-brands fa-linkedin"></i>
+                <p>@MohomedAafiq</p>
+              </div>
+            </div>
+
+            <div style="margin-top: 40px;">
+              <a href="mailto:mohommadaafiq04@email.com" class="btn">Say Hello</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <div class="container">
+          <p>&copy; 2024 Mohomed Aafiq. All rights reserved.</p>
+        </div>
+      </footer>
+
+      <!-- Lenis for Smooth Scrolling -->
+      <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+      <script src="js/main.js"></script>
+</body>
+
+</html>

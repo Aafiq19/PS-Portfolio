@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture 11 - Mohomed Aafiq | Software Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- Dynamic Background Animation (Canvas) -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Snake Scroll Indicator -->
+    <div class="scroll-progress-container">
+        <svg class="scroll-svg" width="40" height="90%" viewBox="0 0 40 100" preserveAspectRatio="none">
+            <path class="scroll-path-track" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+            <path class="scroll-path-progress" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+        </svg>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Aafiq<span style="color:var(--primary-color)">.</span></a>
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#projects">Projects</a></li>
+                        <li><a href="index.html#academic-journey" class="active">Academic Journey</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                    <!-- Theme Toggle Button -->
+                    <button id="themeToggleBtn" class="theme-btn">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <div class="menu-toggle" id="menuToggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Lecture Detail Section -->
+    <section class="section" style="padding-top: 150px; min-height: 80vh;">
+        <div class="container">
+            <div class="lecture-detail-wrapper"
+                style="max-width: 900px; margin: 0 auto; background: var(--card-bg); border-radius: 20px; padding: 50px; border: 1px solid var(--glass-border); backdrop-filter: blur(10px);">
+
+                <div style="margin-bottom: 40px; border-bottom: 1px solid var(--glass-border); padding-bottom: 20px;">
+                    <p
+                        style="color: var(--primary-color); font-weight: 600; margin-bottom: 10px; font-family: var(--font-heading);">
+                        <i class="fa-solid fa-folder-open"></i> LECTURE 11
+                    </p>
+                    <h1 style="font-size: 2.5rem; margin-bottom: 15px;">Portfolio Management — Building and Presenting Your Professional Portfolio</h1>
+                    <p style="color: #aaa; font-size: 1rem; margin-bottom: 25px; display: flex; align-items: center; gap: 8px;">
+                        <i class="fa-solid fa-user-tie" style="color: var(--primary-color);"></i> Conducted By: <span style="color: #fff; font-weight: 500;">Mrs. Hishara Weerasinghe</span>
+                    </p>
+                    <p style="color: #ccc; font-size: 1.1rem;">In this lecture, I learned that a portfolio is much more than a collection of documents — it is a curated, intentional representation of who you are as a professional and learner. I came to understand the wide range of contexts in which portfolios are used: job applications, career advancement, creative industries, educational assessments, freelancing, and even entrepreneurship. What surprised me was how versatile a well-managed portfolio can be. A single, thoughtfully organised portfolio can serve multiple audiences if it is structured clearly and regularly updated.<br><br>The lecture walked through the four main types of portfolios — personal, career/dossier, employment, and assessment portfolios — and explained how each serves a different purpose. The step-by-step guidance on building an assessment portfolio was particularly relevant, covering everything from defining your purpose and collecting materials to organising sections, providing context for each item, and seeking feedback for continuous improvement. I also explored the range of digital platforms available for hosting portfolios, including LinkedIn, Behance, WordPress, and Google Sites.</p>
+                </div>
+
+                <div style="display: grid; gap: 40px;">
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-bullseye"></i> Learning Objectives
+                        </h3>
+                        <ul style="list-style-type: disc; padding-left: 20px; color: #ddd; display: grid; gap: 10px;">
+                            <li>Understand the different types of portfolios and the specific purposes each serves across academic and professional contexts.</li>
+                            <li>Learn the step-by-step process for building a well-structured, audience-appropriate assessment portfolio.</li>
+                            <li>Identify digital tools and platforms available for creating and maintaining an accessible and professional online portfolio.</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-key"></i> Key Concepts Learned
+                        </h3>
+                        <p style="color: #ddd; margin-bottom: 10px;">The most important concept I took away was the idea of providing context for every item in a portfolio. Including a document or project is not enough — you need to explain why it is there, what you learned from it, and what it demonstrates about your growth. This transforms a portfolio from a folder of files into a reflective narrative of development. I also learned that self-assessment sections — reflecting on strengths, weaknesses, and areas for improvement — are not optional additions, but core components that show maturity and self-awareness to any reviewer. Regularly updating the portfolio was another key point: it is a living document, not a one-time submission.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-wrench"></i> Practical Knowledge Gained
+                        </h3>
+                        <div class="tags" style="margin-bottom: 15px;">
+                            <span class="tag">#PortfolioManagement</span>
+                            <span class="tag">#PersonalBranding</span>
+                            <span class="tag">#ProfessionalDevelopment</span>
+                        </div>
+                        <p style="color: #ddd;">This lecture gave me a structured framework for building my own portfolio from scratch. I now understand how to select and organise materials into logical sections, how to write personal statements and reflective entries that add meaning to each piece of work, and how to tailor the presentation for different audiences — whether academic, professional, or creative. Learning about platforms like Behance for creative work and GitHub Pages for technical projects helped me understand that the format of a portfolio should reflect the industry and audience it is designed for. The emphasis on protecting privacy and maintaining backups was also a practical reminder that portfolio management is an ongoing responsibility.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-brain"></i> Personal Reflection
+                        </h3>
+                        <p
+                            style="color: #ddd; font-style: italic; border-left: 3px solid var(--primary-color); padding-left: 15px;">
+                            Building a portfolio has always felt like an administrative task to me — something done at the end of a course rather than throughout it. This lecture changed that perspective entirely. I now see portfolio management as an active, reflective practice that runs in parallel with everything I do academically and professionally. What I found most valuable was the insight that a portfolio tells a story. It is not just evidence of what you have done, but evidence of how you have grown and where you are heading. That narrative element is what makes a portfolio genuinely compelling to a recruiter, examiner, or mentor — and it is something I want to consciously build from this point forward.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div style="margin-top: 50px; text-align: center;">
+                    <a href="index.html#academic-journey" class="btn"><i class="fa-solid fa-arrow-left"></i> Back to
+                        Academic Journey</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Mohomed Aafiq. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lenis for Smooth Scrolling -->
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

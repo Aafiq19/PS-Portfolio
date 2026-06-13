@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture 08 - Mohomed Aafiq | Software Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- Dynamic Background Animation (Canvas) -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Snake Scroll Indicator -->
+    <div class="scroll-progress-container">
+        <svg class="scroll-svg" width="40" height="90%" viewBox="0 0 40 100" preserveAspectRatio="none">
+            <path class="scroll-path-track" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+            <path class="scroll-path-progress" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+        </svg>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Aafiq<span style="color:var(--primary-color)">.</span></a>
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#projects">Projects</a></li>
+                        <li><a href="index.html#academic-journey" class="active">Academic Journey</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                    <!-- Theme Toggle Button -->
+                    <button id="themeToggleBtn" class="theme-btn">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <div class="menu-toggle" id="menuToggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Lecture Detail Section -->
+    <section class="section" style="padding-top: 150px; min-height: 80vh;">
+        <div class="container">
+            <div class="lecture-detail-wrapper"
+                style="max-width: 900px; margin: 0 auto; background: var(--card-bg); border-radius: 20px; padding: 50px; border: 1px solid var(--glass-border); backdrop-filter: blur(10px);">
+
+                <div style="margin-bottom: 40px; border-bottom: 1px solid var(--glass-border); padding-bottom: 20px;">
+                    <p
+                        style="color: var(--primary-color); font-weight: 600; margin-bottom: 10px; font-family: var(--font-heading);">
+                        <i class="fa-solid fa-brain"></i> LECTURE 08
+                    </p>
+                    <h1 style="font-size: 2.5rem; margin-bottom: 15px;">Emotional Intelligence — Understanding and Managing Emotions in Professional Life</h1>
+                    <p style="color: #aaa; font-size: 1rem; margin-bottom: 25px; display: flex; align-items: center; gap: 8px;">
+                        <i class="fa-solid fa-user-tie" style="color: var(--primary-color);"></i> Conducted By: <span style="color: #fff; font-weight: 500;">Mrs. Hishara Weerasinghe</span>
+                    </p>
+                    <p style="color: #ccc; font-size: 1.1rem;">In this lecture, I learned that emotional intelligence (EI) is not a personality trait you are born with — it is a skill set you can deliberately develop. What surprised me most was the distinction between IQ and EQ. While IQ measures cognitive ability — problem solving, reasoning, learning — EQ measures the ability to understand, manage, and leverage emotions in yourself and in relationships with others. Research presented in the lecture suggested that EQ may actually matter more than IQ for career success in most fields, because so much of professional life involves navigating people, not just problems.<br><br>The five domains of emotional intelligence introduced by Daniel Goleman — self-awareness, self-regulation, motivation, empathy, and social skills — gave me a structured way to think about emotional development. I found it particularly powerful to learn that self-awareness is the foundation: if you cannot recognise and label your emotions as they arise, managing them is nearly impossible. The lecture also introduced practical strategies like mindfulness, cognitive reappraisal, and acceptance as tools for developing self-regulation.</p>
+                </div>
+
+                <div style="display: grid; gap: 40px;">
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-bullseye"></i> Learning Objectives
+                        </h3>
+                        <ul style="list-style-type: disc; padding-left: 20px; color: #ddd; display: grid; gap: 10px;">
+                            <li>Understand the five domains of emotional intelligence and how each contributes to personal and professional effectiveness.</li>
+                            <li>Learn the difference between IQ and EQ and why both are important for workplace success and leadership.</li>
+                            <li>Identify practical strategies for developing self-awareness, self-regulation, empathy, and social skills.</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-key"></i> Key Concepts Learned
+                        </h3>
+                        <p style="color: #ddd; margin-bottom: 10px;">The concept of "emotional leakage" — the idea that emotions show up involuntarily through voice, facial expression, posture, and energy — was something I found both fascinating and immediately practical. It explained why staying emotionally aware matters even when you think you are hiding how you feel. I also gained a clearer understanding of intrinsic motivation as an EI domain: emotionally intelligent people are driven by purpose and growth, not just external rewards, and that internal drive makes them more resilient in the face of setbacks. Goleman's framework gave me a vocabulary and a roadmap for emotional development that I had not had before.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-wrench"></i> Practical Knowledge Gained
+                        </h3>
+                        <div class="tags" style="margin-bottom: 15px;">
+                            <span class="tag">#EmotionalIntelligence</span>
+                            <span class="tag">#SelfAwareness</span>
+                            <span class="tag">#ProfessionalDevelopment</span>
+                        </div>
+                        <p style="color: #ddd;">This lecture gave me tools I can apply immediately. Recognising the concept of cognitive reappraisal — consciously choosing to interpret a situation differently in order to change my emotional response — is something I have already started practising in stressful situations. Understanding empathy not just as "feeling for someone" but as actively listening for emotion and picking up on cues made me more intentional in conversations. I also came away with a better understanding of how emotional intelligence applies to leadership: a leader who lacks self-regulation or empathy creates environments of disengagement and high turnover, while emotionally intelligent leaders build motivated, trusting teams.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-brain"></i> Personal Reflection
+                        </h3>
+                        <p
+                            style="color: #ddd; font-style: italic; border-left: 3px solid var(--primary-color); padding-left: 15px;">
+                            This was one of the most personally meaningful lectures in the course for me. I had heard the term "emotional intelligence" many times before, but I had never really understood what it meant in practice. Learning that it can be developed — through mindfulness, reflection, feedback, and deliberate practice — removed the sense that some people are just "naturally good with people" and others are not. The Aristotle quote that opened the lecture stayed with me: being angry is easy, but being angry "at the right person, to the right degree, at the right time" — that is the real challenge. That idea captures what emotional intelligence really is, and why it matters so deeply in both personal and professional life.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div style="margin-top: 50px; text-align: center;">
+                    <a href="index.html#academic-journey" class="btn"><i class="fa-solid fa-arrow-left"></i> Back to
+                        Academic Journey</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Mohomed Aafiq. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lenis for Smooth Scrolling -->
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

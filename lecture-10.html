@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture 10 - Mohomed Aafiq | Software Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- Dynamic Background Animation (Canvas) -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Snake Scroll Indicator -->
+    <div class="scroll-progress-container">
+        <svg class="scroll-svg" width="40" height="90%" viewBox="0 0 40 100" preserveAspectRatio="none">
+            <path class="scroll-path-track" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+            <path class="scroll-path-progress" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+        </svg>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Aafiq<span style="color:var(--primary-color)">.</span></a>
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#projects">Projects</a></li>
+                        <li><a href="index.html#academic-journey" class="active">Academic Journey</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                    <!-- Theme Toggle Button -->
+                    <button id="themeToggleBtn" class="theme-btn">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <div class="menu-toggle" id="menuToggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Lecture Detail Section -->
+    <section class="section" style="padding-top: 150px; min-height: 80vh;">
+        <div class="container">
+            <div class="lecture-detail-wrapper"
+                style="max-width: 900px; margin: 0 auto; background: var(--card-bg); border-radius: 20px; padding: 50px; border: 1px solid var(--glass-border); backdrop-filter: blur(10px);">
+
+                <div style="margin-bottom: 40px; border-bottom: 1px solid var(--glass-border); padding-bottom: 20px;">
+                    <p
+                        style="color: var(--primary-color); font-weight: 600; margin-bottom: 10px; font-family: var(--font-heading);">
+                        <i class="fa-solid fa-utensils"></i> LECTURE 10
+                    </p>
+                    <h1 style="font-size: 2.5rem; margin-bottom: 15px;">Dining Etiquette & Table Manners — Confidence at Every Table</h1>
+                    <p style="color: #aaa; font-size: 1rem; margin-bottom: 25px; display: flex; align-items: center; gap: 8px;">
+                        <i class="fa-solid fa-user-tie" style="color: var(--primary-color);"></i> Conducted By: <span style="color: #fff; font-weight: 500;">Ms. Samudini Sandalika</span>
+                    </p>
+                    <p style="color: #ccc; font-size: 1.1rem;">In this lecture, I learned that dining etiquette is far more than knowing which fork to use — it is a social language that communicates confidence, cultural awareness, and respect. The session covered everything from reading a table setting using the BMW rule (Bread left, Meal centre, Water right) to navigating an eight-course formal dinner, handling awkward situations gracefully, and understanding how dining norms differ across cultures. I found it especially relevant to know that business meals are increasingly common in professional life, and that how you carry yourself at a table can genuinely influence how others perceive your suitability for leadership and client-facing roles.<br><br>The lecture was structured to cover both informal and formal dining, which gave me a complete picture rather than just rules for special occasions. Learning the difference between American and Continental/European utensil styles, how to handle dietary restrictions discreetly, and how to pace yourself with other diners were all practical insights I had never formally considered. The section on modern digital dining etiquette was also very current — in 2025, phone use at the table is widely seen as disrespectful, and the session emphasised that the people in front of you deserve your full attention.</p>
+                </div>
+
+                <div style="display: grid; gap: 40px;">
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-bullseye"></i> Learning Objectives
+                        </h3>
+                        <ul style="list-style-type: disc; padding-left: 20px; color: #ddd; display: grid; gap: 10px;">
+                            <li>Understand the foundational rules of table etiquette, including table setting, napkin use, utensil technique, and seating protocol for both casual and formal dining.</li>
+                            <li>Learn how to navigate conversation, ordering, pacing, and beverage etiquette in professional and social dining contexts.</li>
+                            <li>Identify cultural differences in dining customs from around the world and apply modern digital etiquette standards.</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-key"></i> Key Concepts Learned
+                        </h3>
+                        <p style="color: #ddd; margin-bottom: 10px;">The BMW Rule and the Outside-In utensil rule were among the most immediately memorable frameworks from this lecture. Understanding that each utensil corresponds to a course, and that you simply work from the outside in, removed the anxiety I used to feel at formal settings. I also learned the importance of matching course count with other diners at formal meals — skipping a course can inadvertently rush others and disrupt the social rhythm of the meal. The section on global dining customs was genuinely fascinating: slurping noodles being a compliment in Japan, leaving food on your plate in China signalling satisfaction, and always eating with the right hand in traditional Middle Eastern settings showed me how etiquette is deeply cultural, not universal.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-wrench"></i> Practical Knowledge Gained
+                        </h3>
+                        <div class="tags" style="margin-bottom: 15px;">
+                            <span class="tag">#DiningEtiquette</span>
+                            <span class="tag">#TableManners</span>
+                            <span class="tag">#ProfessionalLife</span>
+                        </div>
+                        <p style="color: #ddd;">After this lecture, I felt confident in situations that would previously have caused me anxiety. I now know how to hold a wine glass correctly (by the stem for white wine, by the bowl for red), how to signal a server that I am finished eating versus still dining, how to handle dropped cutlery, food I dislike, or an accidental spill — all without drawing attention or creating discomfort. The ten golden rules summarised at the end of the lecture gave me a concise reference point to carry into any dining situation. I also came away with greater awareness of how to be a considerate guest at someone's home and how to treat servers with the professionalism they deserve.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-brain"></i> Personal Reflection
+                        </h3>
+                        <p
+                            style="color: #ddd; font-style: italic; border-left: 3px solid var(--primary-color); padding-left: 15px;">
+                            What struck me most about this lecture was the underlying principle it kept returning to: etiquette is not about being perfect — it is about making others feel comfortable. That principle made all the specific rules feel purposeful rather than arbitrary. I also appreciated that the session acknowledged modern realities — digital payments, QR code menus, food photography — rather than treating etiquette as a relic of formal Victorian dining. The group activity simulating a formal dinner was particularly memorable. It was fun, slightly chaotic, and very effective in showing how naturally we slip into bad habits. I will carry these habits with me far beyond university.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div style="margin-top: 50px; text-align: center;">
+                    <a href="index.html#academic-journey" class="btn"><i class="fa-solid fa-arrow-left"></i> Back to
+                        Academic Journey</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Mohomed Aafiq. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lenis for Smooth Scrolling -->
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

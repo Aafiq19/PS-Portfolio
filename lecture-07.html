@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture 07 - Mohomed Aafiq | Software Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- Dynamic Background Animation (Canvas) -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Snake Scroll Indicator -->
+    <div class="scroll-progress-container">
+        <svg class="scroll-svg" width="40" height="90%" viewBox="0 0 40 100" preserveAspectRatio="none">
+            <path class="scroll-path-track" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+            <path class="scroll-path-progress" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+        </svg>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Aafiq<span style="color:var(--primary-color)">.</span></a>
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#projects">Projects</a></li>
+                        <li><a href="index.html#academic-journey" class="active">Academic Journey</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                    <!-- Theme Toggle Button -->
+                    <button id="themeToggleBtn" class="theme-btn">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <div class="menu-toggle" id="menuToggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Lecture Detail Section -->
+    <section class="section" style="padding-top: 150px; min-height: 80vh;">
+        <div class="container">
+            <div class="lecture-detail-wrapper"
+                style="max-width: 900px; margin: 0 auto; background: var(--card-bg); border-radius: 20px; padding: 50px; border: 1px solid var(--glass-border); backdrop-filter: blur(10px);">
+
+                <div style="margin-bottom: 40px; border-bottom: 1px solid var(--glass-border); padding-bottom: 20px;">
+                    <p
+                        style="color: var(--primary-color); font-weight: 600; margin-bottom: 10px; font-family: var(--font-heading);">
+                        <i class="fa-solid fa-briefcase"></i> LECTURE 07
+                    </p>
+                    <h1 style="font-size: 2.5rem; margin-bottom: 15px;">Job Hunting — Navigating the World of Work</h1>
+                    <p style="color: #aaa; font-size: 1rem; margin-bottom: 25px; display: flex; align-items: center; gap: 8px;">
+                        <i class="fa-solid fa-user-tie" style="color: var(--primary-color);"></i> Conducted By: <span style="color: #fff; font-weight: 500;">Mrs. Hishara Weerasinghe</span>
+                    </p>
+                    <p style="color: #ccc; font-size: 1.1rem;">In this lecture, I learned about the practical landscape of job hunting and what it takes to present oneself effectively at every stage of the process. The session built on earlier learning about CVs and interviews, but brought everything together through activity-based learning — including watching real interview footage, identifying dos and don'ts, and participating in structured mock interviews evaluated against a detailed rubric. It reinforced the idea that job hunting is a skill in itself, and one that needs deliberate practice rather than passive knowledge.<br><br>The mock interview evaluation sheet was one of the most insightful tools introduced in the session. It broke down performance into non-verbal behaviours — such as posture, eye contact, and dress — and verbal behaviours — such as listening carefully, demonstrating company knowledge, answering completely yet concisely, and staying calm under pressure. Working through this rubric made me realise just how many dimensions an interviewer is assessing simultaneously.</p>
+                </div>
+
+                <div style="display: grid; gap: 40px;">
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-bullseye"></i> Learning Objectives
+                        </h3>
+                        <ul style="list-style-type: disc; padding-left: 20px; color: #ddd; display: grid; gap: 10px;">
+                            <li>Understand the full scope of the job application process, from CV preparation to post-interview reflection.</li>
+                            <li>Learn how to evaluate both verbal and non-verbal interview performance using structured criteria.</li>
+                            <li>Identify personal interview strengths and areas for development through self-reflection and peer feedback.</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-key"></i> Key Concepts Learned
+                        </h3>
+                        <p style="color: #ddd; margin-bottom: 10px;">The most important concept I took from this lecture was the idea that every element of your behaviour in an interview communicates something — your attire, posture, handshake, eye contact, and the pace of your answers all contribute to the overall impression. The evaluation rubric highlighted that staying calm, responding promptly without rushing, and demonstrating genuine knowledge of the company are distinguishing traits of strong candidates. I also found the self-reflection questions at the end particularly useful — asking whether I would hire myself forced a level of honest self-assessment that is easy to avoid.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-wrench"></i> Practical Knowledge Gained
+                        </h3>
+                        <div class="tags" style="margin-bottom: 15px;">
+                            <span class="tag">#JobHunting</span>
+                            <span class="tag">#MockInterview</span>
+                            <span class="tag">#EmploymentReadiness</span>
+                        </div>
+                        <p style="color: #ddd;">The hands-on nature of this lecture gave me practical experience that reading alone could not provide. By taking on both the interviewer and interviewee roles in mock interviews, I gained perspective from both sides of the table. I understood, for the first time, how quickly an interviewer forms an impression based on non-verbal signals before a word is spoken. The structured evaluation sheet gave me a clear benchmark to measure my own performance against and a concrete improvement plan. Watching and analysing real interview footage also gave me relatable examples of what works and what clearly does not.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-brain"></i> Personal Reflection
+                        </h3>
+                        <p
+                            style="color: #ddd; font-style: italic; border-left: 3px solid var(--primary-color); padding-left: 15px;">
+                            The self-reflection exercise at the end of this session was the part that stayed with me the longest. Being asked "would you hire yourself based on this interview?" is an uncomfortable question, but an incredibly valuable one. I found that I performed better on verbal aspects than non-verbal ones — my answers were structured, but my body language still needed more work. What I valued most about this lecture was how it brought together everything from earlier sessions in a realistic setting. Job hunting can feel overwhelming, but this session helped me realise it is a learnable, practicable skill — and that is genuinely reassuring.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div style="margin-top: 50px; text-align: center;">
+                    <a href="index.html#academic-journey" class="btn"><i class="fa-solid fa-arrow-left"></i> Back to
+                        Academic Journey</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Mohomed Aafiq. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lenis for Smooth Scrolling -->
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

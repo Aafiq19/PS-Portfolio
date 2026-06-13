@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecture 03 - Mohomed Aafiq | Software Developer</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+  <!-- Dynamic Background Animation (Canvas) -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Snake Scroll Indicator -->
+  <div class="scroll-progress-container">
+    <svg class="scroll-svg" width="40" height="90%" viewBox="0 0 40 100" preserveAspectRatio="none">
+      <path class="scroll-path-track" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+      <path class="scroll-path-progress" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+    </svg>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header id="header">
+    <div class="container">
+      <nav>
+        <a href="index.html" class="logo">Aafiq<span style="color:var(--primary-color)">.</span></a>
+        <div style="display: flex; align-items: center; gap: 20px;">
+          <ul class="nav-links" id="navLinks">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="index.html#academic-journey" class="active">Academic Journey</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+          <!-- Theme Toggle Button -->
+          <button id="themeToggleBtn" class="theme-btn">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <div class="menu-toggle" id="menuToggle">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Lecture Detail Section -->
+  <section class="section" style="padding-top: 150px; min-height: 80vh;">
+    <div class="container">
+      <div class="lecture-detail-wrapper"
+        style="max-width: 900px; margin: 0 auto; background: var(--card-bg); border-radius: 20px; padding: 50px; border: 1px solid var(--glass-border); backdrop-filter: blur(10px);">
+
+        <div style="margin-bottom: 40px; border-bottom: 1px solid var(--glass-border); padding-bottom: 20px;">
+          <p
+            style="color: var(--primary-color); font-weight: 600; margin-bottom: 10px; font-family: var(--font-heading);">
+            <i class="fa-solid fa-database"></i> LECTURE 03
+          </p>
+          <h1 style="font-size: 2.5rem; margin-bottom: 15px;">The Art of Negotiation: Mastering Win-Win Outcomes</h1>
+          <p style="color: #aaa; font-size: 1rem; margin-bottom: 25px; display: flex; align-items: center; gap: 8px;">
+            <i class="fa-solid fa-user-tie" style="color: var(--primary-color);"></i> Conducted By: <span
+              style="color: #fff; font-weight: 500;">Mrs. Maneesha Aishcharya</span>
+          </p>
+          <p style="color: #ccc; font-size: 1.1rem;">In this lecture, I learned that negotiation is far more structured
+            and strategic than I had previously assumed. I used to think of negotiation as something that happens
+            naturally
+            in conversation but this session helped me understand it as a skill with a definable process, specific
+            principles,
+            and techniques that can be learned and improved. The four-stage negotiation process preparation, bargaining,
+            closing,
+            and learning gave me a clear framework to approach any negotiation situation, whether it's a salary
+            discussion, a business deal,
+            or even an internal team disagreement. The concept that stood out most to me was BATNA Best Alternative to a
+            Negotiated Agreement.
+            Understanding that your strongest position in any negotiation is knowing exactly what you'll do if the deal
+            falls through was genuinely eye-opening.
+            It reframes negotiation from something anxiety-inducing into something you can approach with confidence and
+            clarity.</p>
+        </div>
+
+        <div style="display: grid; gap: 40px;">
+
+          <div>
+            <h3
+              style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+              <i class="fa-solid fa-bullseye"></i> Learning Objectives
+            </h3>
+            <ul style="list-style-type: disc; padding-left: 20px; color: #ddd; display: grid; gap: 10px;">
+              <li>Understand the foundational principles and stages of effective negotiation.</li>
+              <li>Learn how to identify and use BATNA as a strategic anchor in any negotiation.</li>
+              <li>Identify common negotiation mistakes and communication techniques that lead to win-win outcomes.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3
+              style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+              <i class="fa-solid fa-key"></i> Key Concepts Learned
+            </h3>
+            <p style="color: #ddd; margin-bottom: 10px;">I gained a thorough understanding of the seven key
+              negotiation principles, particularly the ideas of focusing on
+              interests rather than positions and co-owning the process both
+              of which shift the mindset from confrontation to collaboration.
+              I also learned how communication plays a central role through
+              active listening, effective questioning, building rapport,
+              and strategic empathy. The negotiation strategies matrix
+              covering win-win, win-lose, lose-win, lose-lose, and compromise
+              helped me understand that the choice of strategy should depend
+              on how much you value the outcome versus the long-term relationship.</p>
+          </div>
+
+          <div>
+            <h3
+              style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+              <i class="fa-solid fa-wrench"></i> Practical Knowledge Gained
+            </h3>
+            <div class="tags" style="margin-bottom: 15px;">
+              <span class="tag">#NegotiationSkills</span>
+              <span class="tag">#BATNA</span>
+              <span class="tag">#ProfessionalCommunication</span>
+            </div>
+            <p style="color: #ddd;">After this lecture, I was able to approach
+              negotiation scenarios with a structured mindset rather than relying
+              on instinct alone. I now know how to identify my BATNA before entering
+              any negotiation, set clear goals, and recognize common mistakes like
+              letting emotional reactions take over or failing to prepare adequately.
+              The closing strategies such as setting deadlines, bringing in a third party,
+              or using contingent contracts gave me practical tools I can apply in real workplace
+              and business scenarios. This has made negotiation feel like a learnable craft rather than an innate
+              talent.
+            </p>
+          </div>
+
+          <div>
+            <h3
+              style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+              <i class="fa-solid fa-brain"></i> Personal Reflection
+            </h3>
+            <p
+              style="color: #ddd; font-style: italic; border-left: 3px solid var(--primary-color); padding-left: 15px;">
+              What I found most valuable about this lecture was how it connected negotiation to everyday
+              professional life. I always thought of it as something reserved for
+              boardrooms or high-stakes deals, but the session made it clear that
+              negotiation shows up in almost every professional interaction.
+              The role-play activity we did in class really brought the concepts
+              to life — trying to identify interests, apply BATNA, and maintain
+              rapport all at once was genuinely challenging but very instructive.
+              I left feeling like this is a skill I want to keep developing
+              deliberately.
+            </p>
+          </div>
+
+        </div>
+
+        <div style="margin-top: 50px; text-align: center;">
+          <a href="index.html#academic-journey" class="btn"><i class="fa-solid fa-arrow-left"></i> Back to Academic
+            Journey</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Mohomed Aafiq. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lenis for Smooth Scrolling -->
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

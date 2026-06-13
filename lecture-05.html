@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture 03 - Mohomed Aafiq | Software Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- Dynamic Background Animation (Canvas) -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Snake Scroll Indicator -->
+    <div class="scroll-progress-container">
+        <svg class="scroll-svg" width="40" height="90%" viewBox="0 0 40 100" preserveAspectRatio="none">
+            <path class="scroll-path-track" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+            <path class="scroll-path-progress" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+        </svg>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Aafiq<span style="color:var(--primary-color)">.</span></a>
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#projects">Projects</a></li>
+                        <li><a href="index.html#academic-journey" class="active">Academic Journey</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                    <!-- Theme Toggle Button -->
+                    <button id="themeToggleBtn" class="theme-btn">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <div class="menu-toggle" id="menuToggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Lecture Detail Section -->
+    <section class="section" style="padding-top: 150px; min-height: 80vh;">
+        <div class="container">
+            <div class="lecture-detail-wrapper"
+                style="max-width: 900px; margin: 0 auto; background: var(--card-bg); border-radius: 20px; padding: 50px; border: 1px solid var(--glass-border); backdrop-filter: blur(10px);">
+
+                <div style="margin-bottom: 40px; border-bottom: 1px solid var(--glass-border); padding-bottom: 20px;">
+                    <p
+                        style="color: var(--primary-color); font-weight: 600; margin-bottom: 10px; font-family: var(--font-heading);">
+                        <i class="fa-solid fa-database"></i> LECTURE 05
+                    </p>
+                    <h1 style="font-size: 2.5rem; margin-bottom: 15px;"> Crafting an Effective CV (Curriculum Vitae)
+                    </h1>
+                    <p style="color: #aaa; font-size: 1rem; margin-bottom: 25px; display: flex; align-items: center; gap: 8px;">
+                        <i class="fa-solid fa-user-tie" style="color: var(--primary-color);"></i> Conducted By: <span style="color: #fff; font-weight: 500;">Mrs. Hishara Weerasinghe</span>
+                    </p>
+                    <p style="color: #ccc; font-size: 1.1rem;">In this lecture, I learned that a CV is far more than a
+                        list of qualifications it is your first and often most critical opportunity to make an
+                        impression on a potential employer. I came to understand how important it is to approach CV
+                        writing strategically rather than generically. One of the key things I took away was the concept
+                        of tailoring: adjusting the content, keywords, and emphasis of your CV to match the specific
+                        role you are applying for. This was something I had never seriously considered before, and it
+                        changed how I think about job applications entirely.
+
+                        The lecture also covered the structural components of a strong CV,
+                        including the professional summary, work experience with quantifiable
+                        achievements, education, and skills. I found it particularly useful
+                        to learn about Applicant Tracking Systems (ATS) and how many
+                        companies now use automated screening before a human recruiter
+                        even reads an application. Knowing that keyword alignment can
+                        determine whether a CV reaches a real person gave me a much more
+                        practical understanding of what is at stake.</p>
+                </div>
+
+                <div style="display: grid; gap: 40px;">
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-bullseye"></i> Learning Objectives
+                        </h3>
+                        <ul style="list-style-type: disc; padding-left: 20px; color: #ddd; display: grid; gap: 10px;">
+                            <li>Understand the purpose and strategic importance of a CV in the job application process.
+                            </li>
+                            <li>Learn how to structure and format a CV for visual clarity and professional impact.</li>
+                            <li>Identify common CV mistakes and how tailoring content to specific job requirements
+                                improves success rates.</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-key"></i> Key Concepts Learned
+                        </h3>
+                        <p style="color: #ddd; margin-bottom: 10px;">TThe most important concepts I understood from
+                            this lecture were tailoring and ATS optimisation.
+                            A generic CV sent to every employer is far less effective
+                            than one carefully adjusted to reflect the language and
+                            requirements of a specific role. I also learned the importance
+                            of using action verbs and quantifiable achievements when
+                            describing work experience "managed a team" says far less than
+                            "led a team of six to deliver a project 10% under budget."
+                            The structure matters too: clear headings, consistent formatting,
+                            and the right font size all contribute to readability
+                            and professionalism.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-wrench"></i> Practical Knowledge Gained
+                        </h3>
+                        <div class="tags" style="margin-bottom: 15px;">
+                            <span class="tag">#CVWriting</span>
+                            <span class="tag">#JobApplication</span>
+                            <span class="tag">#CareerReadiness</span>
+                        </div>
+                        <p style="color: #ddd;">After this lecture, I was able to sit down and critically
+                            review my own CV with fresh eyes. I identified sections that were too
+                            vague, descriptions that lacked measurable outcomes, and formatting
+                            inconsistencies I had never noticed before. I now know how to structure
+                            each section purposefully, how to write a professional summary that
+                            speaks directly to the role I am targeting, and how to avoid the
+                            common mistakes spelling errors, outdated information,
+                            and irrelevant contenthat can immediately disqualify an
+                            applicant. The peer review exercise reinforced these skills
+                            by having us evaluate each other's work, which was both
+                            constructive and eye-opening.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-brain"></i> Personal Reflection
+                        </h3>
+                        <p
+                            style="color: #ddd; font-style: italic; border-left: 3px solid var(--primary-color); padding-left: 15px;">
+                            This was one of the most immediately practical sessions of the
+                            ourse for me. I came in thinking my CV was reasonably good, and
+                            left realising it needed significant rethinking. What I found most
+                            valuable was learning that a CV is not a fixed document it is a living
+                            one that should be refined for every application. The insight about ATS
+                            systems was something I genuinely had not known before,
+                            and it made me realise how much can go unnoticed in job applications.
+                            I now approach CV writing as a strategic exercise, not just an
+                            administrative one.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div style="margin-top: 50px; text-align: center;">
+                    <a href="index.html#academic-journey" class="btn"><i class="fa-solid fa-arrow-left"></i> Back to
+                        Academic Journey</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Mohomed Aafiq. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lenis for Smooth Scrolling -->
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

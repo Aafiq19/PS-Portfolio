@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture 03 - Mohomed Aafiq | Software Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- Dynamic Background Animation (Canvas) -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Snake Scroll Indicator -->
+    <div class="scroll-progress-container">
+        <svg class="scroll-svg" width="40" height="90%" viewBox="0 0 40 100" preserveAspectRatio="none">
+            <path class="scroll-path-track" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+            <path class="scroll-path-progress" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+        </svg>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Aafiq<span style="color:var(--primary-color)">.</span></a>
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#projects">Projects</a></li>
+                        <li><a href="index.html#academic-journey" class="active">Academic Journey</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                    <!-- Theme Toggle Button -->
+                    <button id="themeToggleBtn" class="theme-btn">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <div class="menu-toggle" id="menuToggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Lecture Detail Section -->
+    <section class="section" style="padding-top: 150px; min-height: 80vh;">
+        <div class="container">
+            <div class="lecture-detail-wrapper"
+                style="max-width: 900px; margin: 0 auto; background: var(--card-bg); border-radius: 20px; padding: 50px; border: 1px solid var(--glass-border); backdrop-filter: blur(10px);">
+
+                <div style="margin-bottom: 40px; border-bottom: 1px solid var(--glass-border); padding-bottom: 20px;">
+                    <p
+                        style="color: var(--primary-color); font-weight: 600; margin-bottom: 10px; font-family: var(--font-heading);">
+                        <i class="fa-solid fa-database"></i> LECTURE 04
+                    </p>
+                    <h1 style="font-size: 2.5rem; margin-bottom: 15px;">Introduction to Professional Skills & Workplace
+                        Employability</h1>
+                    <p style="color: #aaa; font-size: 1rem; margin-bottom: 25px; display: flex; align-items: center; gap: 8px;">
+                        <i class="fa-solid fa-user-tie" style="color: var(--primary-color);"></i> Conducted By: <span style="color: #fff; font-weight: 500;">Mrs. Hishara Weerasinghe</span>
+                    </p>
+                    <p style="color: #ccc; font-size: 1.1rem;">In this lecture, I learned what it genuinely means
+                        to be a professional in today's workplace. It was more than just a
+                        definition it challenged me to think about the difference between technical
+                        knowledge and the softer, transferable skills that employers look for in candidates.
+                        I came to understand that professional skills, often called
+                        "soft skills" or "employability skills," are the qualities that
+                        make someone not just capable at a job, but effective in a team,
+                        adaptable to change, and valuable across industries. Skills like communication, critical
+                        thinking,
+                        time management, and leadership were highlighted as essential, not optional.
+                        What struck me most was the section on values, beliefs, attitudes,
+                        and character. I had never thought about how deeply these shape professional behaviour.
+                        Understanding that values act as a moral compass, and that character is demonstrated through
+                        consistent actions over time,
+                        made me reflect on the kind of professional I want to become.
+                        The Johari Window exercise was particularly interesting
+                        it pushed me to think about what aspects of myself I am aware of,
+                        and what others might see that I don't.</p>
+                </div>
+
+                <div style="display: grid; gap: 40px;">
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-bullseye"></i> Learning Objectives
+                        </h3>
+                        <ul style="list-style-type: disc; padding-left: 20px; color: #ddd; display: grid; gap: 10px;">
+                            <li>Understand the difference between technical skills, soft skills, and transferable
+                                skills, and why all three matter for employability.</li>
+                            <li>Learn how personal values, beliefs, and attitudes influence professional behaviour and
+                                workplace relationships.</li>
+                            <li>Identify key character traits and employability competencies that employers look for in
+                                graduates.</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-key"></i> Key Concepts Learned
+                        </h3>
+                        <p style="color: #ddd; margin-bottom: 10px;">The most important
+                            concept I took from this lecture was the interconnected
+                            nature of professional skills. It is not enough to be
+                            technically strong in one area — employers want well-rounded
+                            individuals who can communicate, collaborate,
+                            problem-solve, and adapt. I also gained a clearer understanding
+                            of the Johari Window as a self-awareness tool, which showed me that knowing
+                            yourself is the first step towards genuine professional development.
+                            Values such as honesty, integrity, responsibility, and compassion are
+                            not just personal ideals; they directly influence how we are perceived
+                            and trusted in professional environments.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-wrench"></i> Practical Knowledge Gained
+                        </h3>
+                        <div class="tags" style="margin-bottom: 15px;">
+                            <span class="tag">#ProfessionalSkills</span>
+                            <span class="tag">#EmployabilitySkills</span>
+                            <span class="tag">#PersonalDevelopment</span>
+                        </div>
+                        <p style="color: #ddd;">This lecture gave me a practical framework for evaluating my
+                            own readiness for the workplace. By categorising skills into technical,
+                            soft, and transferable, I could see where my strengths lie and where
+                            I need to grow. Learning to apply the Johari Window to my own
+                            self-perception also gave me a tool I can use during interviews,
+                            team projects, and performance reviews. Understanding the role
+                            of attitudes and beliefs in shaping behaviour helped me realise that
+                            professional growth starts from within, not just from acquiring
+                            qualifications.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-brain"></i> Personal Reflection
+                        </h3>
+                        <p
+                            style="color: #ddd; font-style: italic; border-left: 3px solid var(--primary-color); padding-left: 15px;">
+                            What I found most valuable about this lecture was how it reframed my
+                            understanding of what "being qualified" actually means. I had always
+                            assumed a degree and technical knowledge were enough, but this session
+                            made it clear that character, values, and attitude are equally
+                            if not more — important to long-term career success. The idea that
+                            employability skills are transferable across industries was also
+                            reassuring; it meant that developing these skills now will benefit me
+                            no matter what path I take. This lecture set the tone for the rest of
+                            the course in a way that felt personal and genuinely relevant.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div style="margin-top: 50px; text-align: center;">
+                    <a href="index.html#academic-journey" class="btn"><i class="fa-solid fa-arrow-left"></i> Back to
+                        Academic Journey</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Mohomed Aafiq. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lenis for Smooth Scrolling -->
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecture 01 - Mohomed Aafiq | Software Developer</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+  <!-- Dynamic Background Animation (Canvas) -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Snake Scroll Indicator -->
+  <div class="scroll-progress-container">
+    <svg class="scroll-svg" width="40" height="90%" viewBox="0 0 40 100" preserveAspectRatio="none">
+      <path class="scroll-path-track" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+      <path class="scroll-path-progress" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+    </svg>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header id="header">
+    <div class="container">
+      <nav>
+        <a href="index.html" class="logo">Aafiq<span style="color:var(--primary-color)">.</span></a>
+        <div style="display: flex; align-items: center; gap: 20px;">
+          <ul class="nav-links" id="navLinks">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="index.html#academic-journey" class="active">Academic Journey</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+          <!-- Theme Toggle Button -->
+          <button id="themeToggleBtn" class="theme-btn">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <div class="menu-toggle" id="menuToggle">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Lecture Detail Section -->
+  <section class="section" style="padding-top: 150px; min-height: 80vh;">
+    <div class="container">
+      <div class="lecture-detail-wrapper"
+        style="max-width: 900px; margin: 0 auto; background: var(--card-bg); border-radius: 20px; padding: 50px; border: 1px solid var(--glass-border); backdrop-filter: blur(10px);">
+
+        <div style="margin-bottom: 40px; border-bottom: 1px solid var(--glass-border); padding-bottom: 20px;">
+          <p
+            style="color: var(--primary-color); font-weight: 600; margin-bottom: 10px; font-family: var(--font-heading);">
+            <i class="fa-solid fa-book-open"></i> LECTURE 01
+          </p>
+          <h1 style="font-size: 2.5rem; margin-bottom: 15px;">Online / Office Etiquette</h1>
+          <p style="color: #aaa; font-size: 1rem; margin-bottom: 25px; display: flex; align-items: center; gap: 8px;">
+            <i class="fa-solid fa-user-tie" style="color: var(--primary-color);"></i> Conducted By: <span
+              style="color: #fff; font-weight: 500;">Mrs. Hishara Weerasinghe</span>
+          </p>
+          <p style="color: #ccc; font-size: 1.1rem;">In this lecture, I learned how the way we communicate especially
+            online has a direct impact on how we are perceived professionally and academically. It was a real
+            eye-opener to realize that habits I use casually with friends, like using abbreviations, writing in all
+            caps, or forwarding random emails, are actually considered unprofessional and inappropriate in a workplace
+            or university setting. The lecture walked us through seven core email etiquette rules, from always including
+            a proper subject line and using the correct title when addressing someone, to never sharing confidential
+            information via email and thinking critically before hitting send.
+            What stuck with me the most was the idea that every email you send creates a permanent record. That thought
+            genuinely made me reflect on how carelessly people myself included sometimes communicate online. The
+            section on social media was equally relevant; I learned that employers and institutions actively look at
+            applicants' profiles, and a single inappropriate post can cost someone an opportunity they worked hard for.
+            core principles.</p>
+        </div>
+
+        <div style="display: grid; gap: 40px;">
+
+          <div>
+            <h3
+              style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+              <i class="fa-solid fa-bullseye"></i> Learning Objectives
+            </h3>
+            <ul style="list-style-type: disc; padding-left: 20px; color: #ddd; display: grid; gap: 10px;">
+              <li>Understand the importance of professional email communication in workplace and academic settings</li>
+              <li>Learn how to apply the seven basic email etiquette rules to avoid common communication mistakes</li>
+              <li>Identify how social media presence can affect academic and career opportunities</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3
+              style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+              <i class="fa-solid fa-key"></i> Key Concepts Learned
+            </h3>
+            <p style="color: #ddd; margin-bottom: 10px;">In this lecture, I gained a solid understanding
+              of what etiquette really means a set of rules that define correct
+              behavior in a given context and why it matters so much in
+              digital communication. I learned that email must always include
+              a clear subject line, a proper greeting using the recipient's
+              correct title, correct grammar, and no use of all caps, slang,
+              abbreviations, or emoticons. I also understood that confidential
+              information such as bank details or identification numbers should
+              never be shared by email, and that forwarding unnecessary or irrelevant
+              content is considered disrespectful of the recipient's time. Beyond email,
+              the lecture helped me see social media as a personal brand something that
+              should be managed carefully because it reflects who you are to the professional world.</p>
+          </div>
+
+          <div>
+            <h3
+              style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+              <i class="fa-solid fa-wrench"></i> Practical Knowledge Gained
+            </h3>
+            <div class="tags" style="margin-bottom: 15px;">
+              <span class="tag">#ProfessionalCommunication</span>
+              <span class="tag">#EmailEtiquette</span>
+              <span class="tag">#DigitalProfessionalism</span>
+            </div>
+            <p style="color: #ddd;">After this lecture, I was able to look
+              at my own email habits and identify areas I needed to improve
+              — starting with always writing a proper subject line and
+              choosing the right tone depending on who I was addressing.
+              I also gained a practical checklist approach: before sending
+              any professional email, I now ask myself whether the content
+              is relevant, accurate, and appropriate, and whether it could
+              be misinterpreted or cause harm. This kind of critical
+              thinking before communicating is a skill I can directly
+              apply when emailing lecturers, potential employers,
+              or professional contacts.</p>
+          </div>
+
+          <div>
+            <h3
+              style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+              <i class="fa-solid fa-brain"></i> Personal Reflection
+            </h3>
+            <p
+              style="color: #ddd; font-style: italic; border-left: 3px solid var(--primary-color); padding-left: 15px;">
+              Honestly, I came into this lecture thinking I already knew how to write a professional email but I was
+              wrong
+              about more things than I expected. The part about social media was especially
+              relevant to where I am right now as a student transitioning toward the workforce.
+              It made me think seriously about my own online presence and the kind of impression
+              I'm putting out there without even realizing it. This lecture gave me practical habits
+              I'll carry with me long after university how I communicate will always reflect
+              who I am professionally.
+            </p>
+          </div>
+
+        </div>
+
+        <div style="margin-top: 50px; text-align: center;">
+          <a href="index.html#academic-journey" class="btn"><i class="fa-solid fa-arrow-left"></i> Back to Academic
+            Journey</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Mohomed Aafiq. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lenis for Smooth Scrolling -->
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

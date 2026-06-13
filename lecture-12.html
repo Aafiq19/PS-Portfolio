@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture 12 - Mohomed Aafiq | Software Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- Dynamic Background Animation (Canvas) -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Snake Scroll Indicator -->
+    <div class="scroll-progress-container">
+        <svg class="scroll-svg" width="40" height="90%" viewBox="0 0 40 100" preserveAspectRatio="none">
+            <path class="scroll-path-track" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+            <path class="scroll-path-progress" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+        </svg>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Aafiq<span style="color:var(--primary-color)">.</span></a>
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#projects">Projects</a></li>
+                        <li><a href="index.html#academic-journey" class="active">Academic Journey</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                    <!-- Theme Toggle Button -->
+                    <button id="themeToggleBtn" class="theme-btn">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <div class="menu-toggle" id="menuToggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Lecture Detail Section -->
+    <section class="section" style="padding-top: 150px; min-height: 80vh;">
+        <div class="container">
+            <div class="lecture-detail-wrapper"
+                style="max-width: 900px; margin: 0 auto; background: var(--card-bg); border-radius: 20px; padding: 50px; border: 1px solid var(--glass-border); backdrop-filter: blur(10px);">
+
+                <div style="margin-bottom: 40px; border-bottom: 1px solid var(--glass-border); padding-bottom: 20px;">
+                    <p
+                        style="color: var(--primary-color); font-weight: 600; margin-bottom: 10px; font-family: var(--font-heading);">
+                        <i class="fa-solid fa-scale-balanced"></i> LECTURE 12
+                    </p>
+                    <h1 style="font-size: 2.5rem; margin-bottom: 15px;">Business Ethics in Practice — Principles, Threats, and Professional Judgement</h1>
+                    <p style="color: #aaa; font-size: 1rem; margin-bottom: 25px; display: flex; align-items: center; gap: 8px;">
+                        <i class="fa-solid fa-user-tie" style="color: var(--primary-color);"></i> Conducted By: <span style="color: #fff; font-weight: 500;">Mr. Nukshan Nismi</span>
+                    </p>
+                    <p style="color: #ccc; font-size: 1.1rem;">In this lecture, I learned that business ethics is not simply a set of rules to follow — it is a framework for exercising professional judgement in situations where the "right" answer is not always obvious. The session opened with an engaging icebreaker where we were asked to classify a series of realistic workplace scenarios as ethical, unethical, or "it depends." That last category turned out to be the most instructive one: it showed that many ethical decisions in professional life are not black-and-white, and that context, intent, and consequences all matter.<br><br>The five fundamental principles of professional ethics — integrity, objectivity, professional competence and due care, confidentiality, and professional behaviour — were introduced with real-world examples drawn primarily from the banking and finance sector. Each principle was illustrated with concrete case studies that made the concepts tangible. I also learned about the five categories of ethical threats: self-interest, self-review, advocacy, familiarity, and intimidation threats, and how recognising these threats early is the first and most critical step in ethical decision-making.</p>
+                </div>
+
+                <div style="display: grid; gap: 40px;">
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-bullseye"></i> Learning Objectives
+                        </h3>
+                        <ul style="list-style-type: disc; padding-left: 20px; color: #ddd; display: grid; gap: 10px;">
+                            <li>Understand the five fundamental principles of professional ethics and how they apply in real business and financial contexts.</li>
+                            <li>Learn how to identify, evaluate, and address the five categories of threats to ethical compliance.</li>
+                            <li>Identify safeguards and professional judgement tools — including the reasonable and informed third party test — for navigating ethical dilemmas.</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-key"></i> Key Concepts Learned
+                        </h3>
+                        <p style="color: #ddd; margin-bottom: 10px;">The concept of the "reasonable and informed third party test" was one of the most practically useful frameworks I encountered in this lecture. It asks: would another knowledgeable, impartial professional reach the same conclusion given the same facts? This test removes the risk of rationalising a decision based on personal bias or pressure, and anchors judgement in professional standards. I also came to understand the difference between an ethical dilemma — where there is no clear right answer and competing principles must be balanced — and a straightforward ethical violation. The safeguards introduced, including internal controls, ethics hotlines, documentation, escalation procedures, and whistleblowing, gave me a practical toolkit for protecting both individuals and organisations from ethical failures.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-wrench"></i> Practical Knowledge Gained
+                        </h3>
+                        <div class="tags" style="margin-bottom: 15px;">
+                            <span class="tag">#BusinessEthics</span>
+                            <span class="tag">#ProfessionalIntegrity</span>
+                            <span class="tag">#EthicalDecisionMaking</span>
+                        </div>
+                        <p style="color: #ddd;">This lecture gave me a much more sophisticated understanding of ethics in professional life than I had before. I now know that complying with a code of ethics is not passive — it requires active monitoring, continuous re-evaluation as new information emerges, and the courage to raise concerns even when doing so is professionally uncomfortable. The case studies on confidentiality, objectivity in lending decisions, and whistleblowing in financial institutions showed me how these principles play out in real careers. Understanding that an accountant's or financial professional's responsibility extends beyond clients and employers to society as a whole was a perspective I had not fully considered before, and it raised the stakes of ethical conduct in a way that felt important.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-brain"></i> Personal Reflection
+                        </h3>
+                        <p
+                            style="color: #ddd; font-style: italic; border-left: 3px solid var(--primary-color); padding-left: 15px;">
+                            What I found most thought-provoking about this lecture was the icebreaker. Some scenarios I initially classified as "unethical" turned out to be more ambiguous than I assumed, and vice versa. That uncertainty — and the recognition that professional life will constantly present me with situations where I must make a judgment call — was both humbling and motivating. I appreciated that the lecture did not treat ethics as a purely theoretical subject; it was grounded in the kind of decisions real professionals face every day. Going into my career, I now understand that ethical competence is as important as any technical skill, and that the moment I stop questioning my own reasoning is the moment I am most at risk of making a poor decision.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div style="margin-top: 50px; text-align: center;">
+                    <a href="index.html#academic-journey" class="btn"><i class="fa-solid fa-arrow-left"></i> Back to
+                        Academic Journey</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Mohomed Aafiq. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lenis for Smooth Scrolling -->
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

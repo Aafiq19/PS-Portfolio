@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture 06 - Mohomed Aafiq | Software Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- Dynamic Background Animation (Canvas) -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Snake Scroll Indicator -->
+    <div class="scroll-progress-container">
+        <svg class="scroll-svg" width="40" height="90%" viewBox="0 0 40 100" preserveAspectRatio="none">
+            <path class="scroll-path-track" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+            <path class="scroll-path-progress" d="M20,0 Q35,25 20,50 Q5,75 20,100" />
+        </svg>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Aafiq<span style="color:var(--primary-color)">.</span></a>
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#projects">Projects</a></li>
+                        <li><a href="index.html#academic-journey" class="active">Academic Journey</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                    <!-- Theme Toggle Button -->
+                    <button id="themeToggleBtn" class="theme-btn">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <div class="menu-toggle" id="menuToggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Lecture Detail Section -->
+    <section class="section" style="padding-top: 150px; min-height: 80vh;">
+        <div class="container">
+            <div class="lecture-detail-wrapper"
+                style="max-width: 900px; margin: 0 auto; background: var(--card-bg); border-radius: 20px; padding: 50px; border: 1px solid var(--glass-border); backdrop-filter: blur(10px);">
+
+                <div style="margin-bottom: 40px; border-bottom: 1px solid var(--glass-border); padding-bottom: 20px;">
+                    <p
+                        style="color: var(--primary-color); font-weight: 600; margin-bottom: 10px; font-family: var(--font-heading);">
+                        <i class="fa-solid fa-comments"></i> LECTURE 06
+                    </p>
+                    <h1 style="font-size: 2.5rem; margin-bottom: 15px;">Mastering Job Interviews — Verbal & Non-Verbal Communication Strategies</h1>
+                    <p style="color: #aaa; font-size: 1rem; margin-bottom: 25px; display: flex; align-items: center; gap: 8px;">
+                        <i class="fa-solid fa-user-tie" style="color: var(--primary-color);"></i> Conducted By: <span style="color: #fff; font-weight: 500;">Mrs. Hishara Weerasinghe</span>
+                    </p>
+                    <p style="color: #ccc; font-size: 1.1rem;">In this lecture, I learned that success in a job interview is not purely about what you say — it is largely about how you say it and how you carry yourself throughout the conversation. The statistic that stayed with me most was that only 7% of communication is conveyed through words, with 38% coming from tone of voice and 55% from body language. That means 93% of the impression I make at an interview is non-verbal. This fundamentally shifted how I think about interview preparation — it is not just about memorising good answers, but about managing my presence, energy, and composure in the room.<br><br>I also gained a thorough understanding of the STAR method (Situation, Task, Action, Result) for structuring answers to competency-based questions. Practicing this framework helped me realise how often people give vague, general responses when interviewers are looking for specific, evidence-backed examples. The lecture also compared successful and unsuccessful candidate behaviours, which made the differences concrete and actionable rather than abstract.</p>
+                </div>
+
+                <div style="display: grid; gap: 40px;">
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-bullseye"></i> Learning Objectives
+                        </h3>
+                        <ul style="list-style-type: disc; padding-left: 20px; color: #ddd; display: grid; gap: 10px;">
+                            <li>Understand the dominant role of non-verbal communication in job interviews and how to manage it effectively.</li>
+                            <li>Learn how to apply the STAR method to structure clear, specific, and compelling answers.</li>
+                            <li>Identify the verbal and behavioural differences between successful and unsuccessful interview candidates.</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-key"></i> Key Concepts Learned
+                        </h3>
+                        <p style="color: #ddd; margin-bottom: 10px;">The 6 C's of Effective Communication — Clear, Concise, Correct, Complete, Concrete, Courteous, and Confident — gave me a practical checklist for evaluating my own communication style. I also learned that the best interview strategy is a personalised one: knowing what I want the interviewer to know about me, what weaknesses I want to minimise, and what I genuinely need to find out about the company. Active listening was emphasised as equally important as speaking — paying attention, seeking clarification, and responding appropriately demonstrate maturity and genuine engagement. The language support section also helped me find more professional vocabulary for describing my strengths, education, and experience in a structured way.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-wrench"></i> Practical Knowledge Gained
+                        </h3>
+                        <div class="tags" style="margin-bottom: 15px;">
+                            <span class="tag">#InterviewSkills</span>
+                            <span class="tag">#ProfessionalCommunication</span>
+                            <span class="tag">#CareerPreparation</span>
+                        </div>
+                        <p style="color: #ddd;">This lecture improved my practical readiness for real interviews in several ways. I now approach preparation with a clear structure: researching the company, preparing evidence-based answers using STAR, and consciously practising my body language, posture, and eye contact. The mock interview activities helped me experience the pressure of an actual interview setting and identify specific habits — such as overusing filler words or giving answers that are too brief — that I need to work on. Learning how to describe my education, strengths, and experience using precise grammatical structures also gave me more confidence in expressing myself professionally in English.</p>
+                    </div>
+
+                    <div>
+                        <h3
+                            style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-solid fa-brain"></i> Personal Reflection
+                        </h3>
+                        <p
+                            style="color: #ddd; font-style: italic; border-left: 3px solid var(--primary-color); padding-left: 15px;">
+                            What I found genuinely surprising about this lecture was how much the non-verbal communication research shifted my thinking. I had always focused on preparing good answers, but realising that most of the impression is formed through body language and tone made me rethink my entire approach. The comparison between successful and unsuccessful candidates was particularly helpful — it made the differences feel very real and motivating. Going through the mock interview process was uncomfortable at first, but it was one of the most valuable experiences of the course. Seeing where I could improve — and receiving honest feedback from peers — gave me a level of self-awareness I would not have gained from reading alone.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div style="margin-top: 50px; text-align: center;">
+                    <a href="index.html#academic-journey" class="btn"><i class="fa-solid fa-arrow-left"></i> Back to
+                        Academic Journey</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Mohomed Aafiq. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lenis for Smooth Scrolling -->
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
